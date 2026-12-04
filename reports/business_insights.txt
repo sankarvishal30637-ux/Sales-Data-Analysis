@@ -1,0 +1,40 @@
+
+========================================
+       SALES DATA ANALYSIS REPORT
+========================================
+
+PROJECT: Sales Data Analysis Using Python
+PERIOD: January - June 2026
+
+1. OVERALL SALES PERFORMANCE
+----------------------------------------
+Total Revenue: Rs. 64,220,500.00
+Total Orders: 1800
+Total Products Sold: 5445
+
+2. MONTHLY SALES PERFORMANCE
+----------------------------------------
+Best Sales Month: June
+Monthly Revenue: Rs. 11,624,100.00
+
+3. PRODUCT PERFORMANCE
+----------------------------------------
+Best Selling Product: Laptop
+Product Revenue: Rs. 25,960,000.00
+
+4. CITY PERFORMANCE
+----------------------------------------
+Top Performing City: Pune
+City Revenue: Rs. 8,313,900.00
+
+5. BUSINESS RECOMMENDATIONS
+----------------------------------------
+1. Focus on increasing laptop sales.
+2. Study June sales strategies for future campaigns.
+3. Explore opportunities to improve Chennai sales.
+4. Maintain inventory for high-performing products.
+5. Use monthly sales trends for business planning.
+
+========================================
+           END OF REPORT
+========================================
