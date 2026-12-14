@@ -56,4 +56,4 @@ pip install pandas numpy matplotlib
 Run the analysis using Python or Google Colab.
 
 ## Author
-Python Data Analysis Project
+Vishal S S
